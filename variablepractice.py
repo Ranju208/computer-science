@@ -26,9 +26,9 @@ print("The swap value of b is", b)
 num1=25
 num2=30
 num3=50
-if(num1>num2 and num1>nm3):
+if(num1>num2 and num1>num3):
     print("the gratest number is", num1)
-    elseif(num2>num3 and num2>num1)
+elif(num2>num3 and num2>num1):
     print("The gratest number is ", num2)
 else: print("The greatest number is", num3)
     
